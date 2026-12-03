@@ -1,3 +1,11 @@
+:root {
+  --cor-bege: #EAE1DA;
+  --cor-magenta: #963A78;
+  --cor-rosa: #F49BAF;
+  --cor-branco: #FFFFFF;
+  --cor-texto: #171315;
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -5,9 +13,9 @@
 }
 
 body {
-  font-family: Arial, sans-serif;
-  background-color: #eae1da;
-  color: #171315;
+  font-family: 'Inter', sans-serif;
+  background-color: var(--cor-bege);
+  color: var(--cor-texto);
 }
 
 a {

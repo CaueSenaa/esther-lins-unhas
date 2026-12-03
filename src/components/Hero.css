@@ -16,12 +16,13 @@
 }
 
 .hero-content h1 {
+    font-family: 'Playfair Display', serif;
     font-size: 56px;
     line-height: 1.1;
 }
 
 .hero-content h1 span {
-    color: #963a78;
+    color: var(--cor-magenta);
 }
 
 .hero-content p {

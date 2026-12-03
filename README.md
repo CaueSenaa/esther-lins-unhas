@@ -38,7 +38,7 @@ Em desenvolvimento.
 2. Entre na pasta do projeto:
 
    ```bash
-   cd landing-page
+   cd esther-lins-unhas
    ```
 
 3. Instale as dependências:
