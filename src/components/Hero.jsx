@@ -1,4 +1,5 @@
 import './Hero.css'
+import imagemUnhas from '../assets/unhas-esther.jpeg'
 
 function Hero() {
     return (
@@ -20,6 +21,12 @@ function Hero() {
                     Agendar horário
                 </a>
             </div>
+
+            <img
+                className='hero-image'
+                src={imagemUnhas} 
+                alt="Mãos esmaltadas em tom magenta" 
+            />
         </section>
     )
 }

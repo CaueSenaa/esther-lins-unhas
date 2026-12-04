@@ -10,10 +10,15 @@ nav {
 }
 
 .logo {
-    color: var(--cor-magenta);
-    font-size: 24px;
-    font-weight: bold;
-    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 130px;
+    height: auto;
+    display: block;
+    object-fit: contain;
 }
 
 .nav-links {
@@ -27,9 +32,28 @@ nav {
 }
 
 .btn-agendar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+    white-space: nowrap;
     background-color: var(--cor-magenta);
     color: var(--cor-branco);
     padding: 12px 20px;
     border-radius: 25px;
     text-decoration: none;
+}
+
+@media (max-width: 900px) {
+    nav {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px 6%;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px;
+    }
 }

@@ -1,11 +1,12 @@
 import './Navbar.css'
+import logoEsther from '../assets/logo-esther.png'
 
 function Navbar() {
     return (
      <header>
         <nav>
             <a href="#inicio" className="logo">
-              Esther Lins
+              <img src={logoEsther} alt="Esther Lins Unhas" />
             </a>
 
             <div className="nav-links">

@@ -5,6 +5,11 @@
     align-items: center;
     position: relative;
     overflow: hidden;
+    background: linear-gradient(
+        to bottom,
+        var(--cor-bege) 92%,
+        var(--cor-branco) 100%
+    );
 }
 
 .hero-content {
@@ -27,4 +32,42 @@
 
 .hero-content p {
     line-height: 1.6;
+}
+
+.hero-image {
+    width: 42%;
+    max-width: 440px;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+@media (max-width: 900px) {
+    .hero {
+        flex-direction: column;
+        min-height: auto;
+        padding: 60px 6%;
+        gap: 32px;
+    }
+
+    .hero-content {
+        align-items: center;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 44px;
+    }
+
+    .hero-content .btn-agendar {
+        display: inline-flex;
+        align-self: center;
+        width: max-content;
+        max-width: max-content;
+        flex: none;
+    }
+
+    .hero-image {
+        width: min(100%, 380px);
+    }
 }
