@@ -42,6 +42,12 @@ nav {
     padding: 12px 20px;
     border-radius: 25px;
     text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn-agendar:hover {
+    background-color: #7d2e62;
+    transform: translateY(-2px);
 }
 
 @media (max-width: 900px) {

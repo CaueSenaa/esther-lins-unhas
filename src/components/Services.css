@@ -1,7 +1,12 @@
 
 .services {
     padding: 80px 8%;
-    background-color: var(--cor-branco);
+    background: linear-gradient(
+        to bottom,
+        var(--cor-branco) 25%,
+        #f7f3f0 90%,
+        var(--cor-bege) 100%
+    );
 }
 
 /* CABEÇALHO DA SEÇÃO */
