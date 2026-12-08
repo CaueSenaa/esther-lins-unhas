@@ -10,16 +10,25 @@ function Booking() {
         evento.preventDefault()
 
         console.log('Valor da data:', data)
+
         const [ano, mes, dia] = data.split('-')
         const dataFormatada = `${dia}/${mes}/${ano}`
 
         const mensagem = `Olá, Esther! Gostaria de agendar um horário.
 
         Nome: ${nome}
+
         Serviço: ${servico}
+
         Data desejada: ${dataFormatada}`
 
-        const numeroWhatsApp = '5511943624078'
+        const numeroWhatsApp = import.meta.env.VITE_WHATSAPP_NUMBER
+
+        if (!numeroWhatsApp) {
+            alert('Não foi possível abrir o WhatsApp agora. Tente novamente mais tarde.')
+            return
+        }
+
         const linkWhatsApp = `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(mensagem)}`
 
         console.log(linkWhatsApp)
