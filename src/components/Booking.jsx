@@ -96,7 +96,7 @@ function Booking() {
                         </option>
 
                         <option value="Esmaltação dos pés">
-                            Esmlatação dos pés - R$ 20,00
+                            Esmaltação dos pés - R$ 20,00
                         </option>
 
                         <option value="Limpeza das mãos">
